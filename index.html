@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SmartBuzz Support</title>
-  <meta name="description" content="Help and support for SmartBuzz: Charge Alert, Location Alert and Don't Forget for iPhone.">
+  <meta name="description" content="Help and support for SmartBuzz: Charge Alert, Location Alert and Don't Forget for iPhone and Android.">
   <link rel="icon" href="assets/logo.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -24,17 +24,21 @@
 
       <div class="card">
         <strong>Contact us</strong>
-        <p style="margin: 6px 0 14px;">Questions, problems or ideas? We'd love to hear from you. Please include your iPhone model and iOS version if something isn't working.</p>
+        <p style="margin: 6px 0 14px;">Questions, problems or ideas? We'd love to hear from you. Please include your phone model and its iOS or Android version if something isn't working.</p>
         <a class="button" href="mailto:smartbuzz.app@gmail.com?subject=SmartBuzz%20support">Email smartbuzz.app@gmail.com</a>
       </div>
 
       <h2>Charge Alert</h2>
       <details>
-        <summary>Why does Charge Alert need the app to stay open?</summary>
+        <summary>Why does Charge Alert need the app to stay open on iPhone?</summary>
         <p>iOS doesn't let apps check the battery level in the background. Tap <strong>Start Charge Alert</strong> and SmartBuzz shows a dimmed Charging Mode screen that keeps your iPhone awake, so it can alert you at your chosen level. To be alerted with the app closed, set up the Shortcuts automation below.</p>
       </details>
       <details>
-        <summary>How do I get the alert with the app closed?</summary>
+        <summary>Does Charge Alert work with the app closed on Android?</summary>
+        <p>Yes. On Android, tap <strong>Start Charge Alert</strong> and you can close SmartBuzz. It keeps watching the battery while your phone is charging, with an ongoing notification you can use to stop it, and rings when your level is reached. It stops by itself if you unplug.</p>
+      </details>
+      <details>
+        <summary>How do I get the alert with the app closed on iPhone?</summary>
         <ol>
           <li>Open the <strong>Shortcuts</strong> app and tap <strong>Automation</strong>.</li>
           <li>Tap <strong>New Automation</strong>, then choose <strong>Battery Level</strong>.</li>
@@ -44,21 +48,22 @@
         <p>Tip: turn off <strong>Notify When Run</strong> so you only see the SmartBuzz alert.</p>
       </details>
       <details>
-        <summary>Why can I only choose levels like 63%, 68% or 73%?</summary>
-        <p>iOS reports the battery level in 5% steps, so alert levels follow the same steps. The highest choice is 98% because 100% isn't always reported accurately.</p>
+        <summary>Why can I only choose levels like 63%, 68% or 73% on iPhone?</summary>
+        <p>iOS reports the battery level in 5% steps, so alert levels follow the same steps. The highest choice is 98% because 100% isn't always reported accurately. Android reports every 1%, so on Android you can choose any level up to 100%.</p>
       </details>
 
       <h2>Location Alert and Don't Forget</h2>
       <details>
-        <summary>Why does SmartBuzz ask for location access “Always”?</summary>
-        <p>So it can alert you when you arrive at or leave a saved place, even when the app is closed. SmartBuzz uses Apple's low-power region monitoring, not constant GPS, and your location never leaves your iPhone. See our <a href="privacy/">Privacy Policy</a>.</p>
+        <summary>Why does SmartBuzz ask for location access all the time?</summary>
+        <p>So it can alert you when you arrive at or leave a saved place, even when the app is closed. SmartBuzz uses your phone's low-power place monitoring (Apple's region monitoring on iPhone, Google Play services geofencing on Android), not constant GPS, and SmartBuzz never sends your location to us. See our <a href="privacy/">Privacy Policy</a>.</p>
       </details>
       <details>
         <summary>My alert arrived a little late. Is that normal?</summary>
-        <p>Yes, a short delay is normal. iOS detects places using Wi-Fi and mobile signal, which are usually accurate to 50–100 m, so alerts typically arrive within a minute or two of crossing the edge of the area. A bigger radius makes alerts earlier and more reliable. Don't Forget reminders arrive once you're outside the area, so for things like the stove, check before you go.</p>
+        <p>Yes, a short delay is normal. Your phone detects places using Wi-Fi and mobile signal, which are usually accurate to 50–100 m, so alerts typically arrive within a minute or two of crossing the edge of the area. A bigger radius makes alerts earlier and more reliable. Don't Forget reminders arrive once you're outside the area, so for things like the stove, check before you go.</p>
       </details>
       <details>
         <summary>I'm not getting alerts at all</summary>
+        <p><strong>On iPhone:</strong></p>
         <ul>
           <li>Settings › SmartBuzz › Location: choose <strong>Always</strong> and turn on <strong>Precise Location</strong>.</li>
           <li>Settings › SmartBuzz › Notifications: turn on <strong>Allow Notifications</strong> and <strong>Time Sensitive Notifications</strong>.</li>
@@ -66,20 +71,29 @@
           <li>Make sure the place or checklist isn't paused, and that today is one of its chosen days.</li>
           <li>Low Power Mode can delay location alerts slightly.</li>
         </ul>
+        <p><strong>On Android:</strong></p>
+        <ul>
+          <li>Settings › Apps › SmartBuzz › Permissions › Location: choose <strong>Allow all the time</strong> and turn on <strong>Use precise location</strong>.</li>
+          <li>Settings › Apps › SmartBuzz › Notifications: make sure notifications are on.</li>
+          <li>Check that Location is on for your phone and that Do Not Disturb isn't silencing SmartBuzz.</li>
+          <li>Make sure the place or checklist isn't paused, and that today is one of its chosen days.</li>
+          <li>Some phones limit apps to save battery. If alerts are often late, set Settings › Apps › SmartBuzz › Battery to <strong>Unrestricted</strong>.</li>
+        </ul>
       </details>
       <details>
         <summary>Is there a limit to how many places I can save?</summary>
-        <p>No. iOS watches up to 20 places at a time for each app, so if you save more than that, SmartBuzz automatically keeps the nearest ones active as you move.</p>
+        <p>No. Phones limit how many places each app can watch at once (20 on iPhone, 100 on Android), so if you save more than that, SmartBuzz automatically keeps the nearest ones active as you move.</p>
       </details>
       <details>
-        <summary>Why is the alert sound quiet when my iPhone is on silent?</summary>
-        <p>When SmartBuzz is open, alerts play even on silent. When it's closed, alerts arrive as notifications, which follow your iPhone's ring/silent switch and Focus settings.</p>
+        <summary>Why is the alert sound quiet when my phone is on silent?</summary>
+        <p>On iPhone, when SmartBuzz is open, alerts play even on silent. When it's closed, alerts arrive as notifications, which follow your iPhone's ring/silent switch and Focus settings.</p>
+        <p>On Android, Charge Alert rings like an alarm, so it plays at alarm volume even on silent (unless Do Not Disturb blocks alarms). Location Alert and Don't Forget arrive as notifications, which follow your phone's sound and Do Not Disturb settings.</p>
       </details>
 
       <h2>Your data</h2>
       <details>
         <summary>Do I need an account? Is my data backed up?</summary>
-        <p>No account is needed, and everything stays on your iPhone. Your iPhone's own iCloud or computer backup includes SmartBuzz data. Optional sign-in and sync may come in a future update.</p>
+        <p>No account is needed, and everything stays on your phone. Your phone's own backup includes SmartBuzz data: iCloud or a computer on iPhone, your Google account on Android. Optional sign-in and sync may come in a future update.</p>
       </details>
       <details>
         <summary>How do I delete my data?</summary>
@@ -88,7 +102,7 @@
     </main>
 
     <footer class="site">
-      © 2026 SmartBuzz · <a href="./">Support</a> · <a href="privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a>
+      © 2026 SmartBuzz · <a href="./">Support</a> · <a href="privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (iPhone: Apple standard EULA)</a>
     </footer>
   </div>
 </body>
